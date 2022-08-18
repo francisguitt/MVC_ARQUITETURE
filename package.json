@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start":" /src/server.js",
+    "start":" ./src/server.js",
     "dev":"nodemon -e js mjs , mustache src/server.js"
   },
   "author": "guitt/zoom",
