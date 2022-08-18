@@ -1,0 +1,24 @@
+{
+  "name": "auth-lesson",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":" /src/server.js",
+    "dev":"nodemon -e js mjs , mustache src/server.js"
+  },
+  "author": "guitt/zoom",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.1",
+    "mustache-express": "^1.3.2",
+    "pg": "^8.7.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.21.3"
+  },
+  "devDependencies": {
+    "dotenv": "^16.0.1"
+  }
+}
