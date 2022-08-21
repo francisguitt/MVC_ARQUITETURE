@@ -23,7 +23,6 @@ const Products = sequelize.define('Products', {
     }
 }, {
     tableName: "products",
-    // tableName: "customers",
     timestamps: false
 })
 
