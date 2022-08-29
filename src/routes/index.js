@@ -11,10 +11,10 @@ const UpdateController = require('../controllers/updateController.js');
 const deleteProducts = require('../controllers/deleteProducts.js');
 
 routes.get('/home', homeCotroller);
-routes.get('/listar', listAllController);
+routes.get('/list', listAllController);
 routes.get('/customers', Auth.private, customers_DB);
-routes.post('/cadastrar', Auth.private, products_DB);
-routes.put('/atualizar/:id', UpdateController);
+routes.post('/register', Auth.private, products_DB);
+routes.put('/apdate/:id', UpdateController);
 routes.delete('/remove/:id', deleteProducts);
 
 
