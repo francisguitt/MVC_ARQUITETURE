@@ -1,0 +1,102 @@
+{{>partials/header}}
+<div class="container-form">
+    <div style="display: flex ; justify-content:space-between">
+        <h2> Painel De gerenciamento</h2>
+    </div>
+
+
+
+
+    <form action="/cadastrar" method="post">
+        <fieldset>
+            <legend style="
+            padding: 6px;
+            font-size: 18px;
+            color: tomato;
+          
+
+            ">Cadastrar Items</legend>
+            <label>Nome do Item</label>
+            <input type="text" autocomplete="off" placeholder="nome do item" name="name">
+            <label>Descrição</label>
+            <input type="text" name="desc" placeholder="descrição do item" autocomplete="off">
+            <label>Categoria</label>
+            <input type="text" name="category" placeholder="categoria do item" autocomplete="off">
+            <label>Preço</label>
+            <input type="number" name="price" placeholder="valor do item " autocomplete="off">
+            <input type="submit" value="Cadastrar" style="background-color:rgb(56, 139, 235);">
+            <hr />
+        </fieldset>
+
+
+
+    </form>
+</div>
+<div class="container-form">
+    <form action="/atualizar" method="post">
+        <fieldset>
+            <legend style="
+            padding: 6px;
+            font-size: 18px;
+              color: tomato;
+
+                ">Atualizar Items</legend>
+
+            <label>ID</label>
+            <div style="display:flex;  align-items: center;">
+                <input type="text" placeholder="buscar por id" autocomplete="off" name="id">
+                <a href="/atualizar/3" style="margin-left: 10%;"><button
+                        style="background-color:rgb(185, 232, 240) ;">Buscar</button></a>
+            </div>
+            <label>Alterar Nome do produtos</label>
+            <input type="text" placeholder="alterar nome do item" autocomplete="off" name="name">
+            <label>Alterar Descrição </label>
+            <input type="text" placeholder="alterar descxrição do item" autocomplete="off" name="desc">
+            <label>Alterar Categoria</label>
+            <input type="text" placeholder="alterar categoria do item" autocomplete="off" name="category">
+            <label>Alterar Preço</label>
+            <input type="text" placeholder="alterar valor do item " autocomplete="off" name="price">
+            <input type="submit" value="Atualizar" style="background-color: rgb(101, 235, 139);">
+        </fieldset>
+        <hr />
+        <fieldset style="display:flex; ">
+            <legend style="
+            /* padding: 6px; */
+            font-size: 18px;
+              color: tomato;
+
+                ">Deletar Items</legend>
+            <label>Buscar por Nome</label>
+            <div style="display:flex; align-items: center;">
+                <input type="search" placeholder="deletar produto por nome">
+                <a href="" style="margin-left: 10%;"><button>Deletar</button></a>
+            </div>
+            <label>Buscar por ID</label>
+            <div style="display:flex;  align-items: center;">
+                <input type="text" placeholder="deletar por ID" autocomplete="off">
+                <a href="" style="margin-left: 10%;"><button>Deletar</button></a>
+            </div>
+
+            <hr />
+
+            <label>Filtrar</label>
+            <div style="display:flex;  align-items: center;">
+                <input type="text" placeholder="filtrar items a serem apagados" autocomplete="off">
+                <a href="" style="margin-left: 10%;"><button>Deletar</button></a>
+            </div>
+
+            <label>Deletar Registros</label>
+            <div style="display:flex;  align-items: center;">
+                <input type="text" placeholder="deletar todos registros" autocomplete="off">
+                <a href="" style="margin-left: 10%;"><button>Deletar</button></a>
+            </div>
+            <label>Deletar por Categoria</label>
+            <div style="display:flex;  align-items: center;">
+                <input type="text" placeholder="deletar por categoria" autocomplete="off">
+                <a href="" style="margin-left: 10%;"><button>Deletar</button></a>
+            </div>
+        </fieldset>
+    </form>
+    </form>
+</div>
+<hr />

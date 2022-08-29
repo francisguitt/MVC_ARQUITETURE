@@ -1,5 +1,10 @@
-const Home = (req, res) => {
-    res.send('Bem vindos');
+
+const Home = async(req, res) => {
+    res.render('pages/home', {
+  
+    })
 }
+
+
 
 module.exports = Home;

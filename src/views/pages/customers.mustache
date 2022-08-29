@@ -1,2 +1,17 @@
 {{>partials/header}}
+<h1>Lista de Clientes</h1>
+{{#allCustomers}}
+<ul>
+<li>
+{{name}} 
+{{email}} 
+{{cpf}} 
+{{address}}
+ {{city}}
+{{state}}
+{{birthday}}
+<hr/>
+</li>
+</ul>
+{{/allCustomers}}
 {{>partials/footer}}

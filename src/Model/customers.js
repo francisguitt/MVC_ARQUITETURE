@@ -4,6 +4,7 @@ const sequelize = require('../instances/pg.js');
 const Customers = sequelize.define('Customers', {
     id: {
         primaryKey: true,
+        autoIncrement: true,
         type: DataTypes.INTEGER
     },
     name: {

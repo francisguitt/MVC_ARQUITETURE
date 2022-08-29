@@ -1,0 +1,26 @@
+{{>partials/header}}
+<h2>Lista de produtos</h2>
+<hr />
+<div class="list">
+    <table border="1" width="100%">
+        <td width="10%">Id</td>
+        <td width="10%">Nome</td>
+        <td width="10%">Descrição</td>
+        <td width="10%">Categoria</td>
+        <td width="10%">Preço</td>
+        </tr>
+
+        {{#listAllProducts}}
+
+        <tr>
+            <td width="10%" height="40">{{id}} </td>
+            <td width="10%" height="40">{{name}}</td>
+            <td width="10%" height="40">{{description}}</td>
+            <td width="10%" height="40">{{category}}</td>
+            <td width="10%" height="40">{{price}}</td>
+        </tr>
+        {{/listAllProducts}}
+
+    </table>
+</div>
+<hr />

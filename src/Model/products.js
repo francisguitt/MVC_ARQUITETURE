@@ -3,7 +3,8 @@ const sequelize = require('../instances/pg.js');
 
 const Products = sequelize.define('Products', {
     id: {
-        primaryKey: true,
+    primaryKey:true,
+        autoIncrement:true,
         type: DataTypes.INTEGER
     },
     name: {
@@ -18,9 +19,6 @@ const Products = sequelize.define('Products', {
     price: {
         type: DataTypes.NUMBER
     },
-    in_stock: {
-        type: DataTypes.BOOLEAN
-    }
 }, {
     tableName: "products",
     timestamps: false
