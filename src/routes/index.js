@@ -14,7 +14,7 @@ routes.get('/home', homeCotroller);
 routes.get('/list', listAllController);
 routes.get('/customers', Auth.private, customers_DB);
 routes.post('/register', Auth.private, products_DB);
-routes.put('/apdate/:id', UpdateController);
+routes.put('/update/:id', UpdateController);
 routes.delete('/remove/:id', deleteProducts);
 
 
